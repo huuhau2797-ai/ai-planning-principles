@@ -1,12 +1,17 @@
 # AI Planning Principles
 
-Planning principles for multi-step AI work: scope, checkpoints, estimates.
+# Your agent doesn't fail at execution. It fails at the plan.
+
+**Scope, checkpoints, estimates — the cheat code behind multi-step work that actually lands.**
+
+Give an agent a big goal and it starts moving immediately — in a direction nobody chose, with no checkpoints to notice the drift. By the time you see the problem, half the budget is spent building the wrong thing beautifully.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -17,16 +22,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: planning, ai-agents, workflow.
+Plan like it matters. Because the rework costs more.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in our own system. The underlying ideas belong to their original authors; the wording, selection and arrangement here are ours.
+*Distilled from published research and open-source projects, rewritten
+and battle-tested in a working personal AI system.*
